@@ -1,0 +1,63 @@
+name: Bug report
+description: Something in debugx isn't working as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal code or CLI command that reproduces the issue.
+      render: python
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: debug-report
+    attributes:
+      label: Relevant excerpt from debug_report.json
+      description: >
+        If applicable, paste the relevant (already-masked) section of a debugx report.
+        Please double-check no secrets are included even though debugx masks them by default.
+      render: json
+
+  - type: input
+    id: version
+    attributes:
+      label: debugx version
+      description: Output of `debugx version`
+    validations:
+      required: true
+
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Other
+    validations:
+      required: true

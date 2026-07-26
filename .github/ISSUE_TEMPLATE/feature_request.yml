@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a new collector, output format, plugin capability, or CLI command.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Please confirm
+      options:
+        - label: This does not require debugx to make network calls beyond local reachability checks
+          required: true
+        - label: This does not require executing arbitrary shell commands
+          required: true
